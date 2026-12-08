@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Exa 网页搜索",
+    "description": "为网页搜索增加 Exa 提供方：支持关键词或神经网络检索，返回摘要与发布日期。需在启动环境设置 EXA_API_KEY 并重启 DSH；网页获取仍由现有 http 提供方负责，查询发送至 https://api.exa.ai/search。"
+  }
+}

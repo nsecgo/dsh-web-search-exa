@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Exa web search",
+    "description": "Adds Exa as a search provider for web_search: keyword or neural retrieval with highlight snippets and publication dates. Set EXA_API_KEY in the launch environment and restart DSH; page fetching still uses the existing http provider, and queries go to https://api.exa.ai/search."
+  }
+}

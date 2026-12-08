@@ -1,0 +1,6 @@
+# dsh-web-search-exa bundle patch: insert the Exa search provider row.
+# The provider reads EXA_API_KEY from the launch environment when no literal
+# apiKey is configured in the profile patch, so no secret belongs in this file.
+- insert:
+    - id: web-search-exa
+      name: 'dsh-web-search-exa'
