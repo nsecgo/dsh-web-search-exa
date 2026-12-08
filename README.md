@@ -16,8 +16,8 @@
 dsh plugin --profile web add git+ssh://git@github.com/nsecgo/dsh-web-search-exa.git
 ```
 
-- 需要本机有访问该仓库的 GitHub SSH key；使用 HTTPS 时把 URL 换成 `https://github.com/nsecgo/dsh-web-search-exa.git`。
-- 安装后重启 DSH；已安装旧版时使用同一命令更新。
+- 需要本机有访问该仓库的 GitHub SSH key；使用 HTTPS 时把 URL 换成 `git+https://github.com/nsecgo/dsh-web-search-exa.git`。
+- 安装后重启 DSH；如果插件管理器没有自动启用该 bundle，在 **Plugins** 页面启用 `dsh-web-search-exa`。
 - 目标机器需要在启动 DSH 的环境中设置 `EXA_API_KEY`。
 
 ## 使用
