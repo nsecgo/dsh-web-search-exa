@@ -1,6 +1,6 @@
 # dsh-web-search-exa（自维护）
 
-自维护的 DeepSeek Harness Exa 搜索提供方，基于官方 `@deepseek-ai/dsh-web-search-exa@0.2.2-rc.1` 的源码 fork，适配 DSH `0.2.2-rc.5`。
+自维护的 DeepSeek Harness Exa 搜索提供方，基于官方 `@deepseek-ai/dsh-web-search-exa@0.2.2-rc.1` 的源码 fork，适配 DSH `0.3.0-rc.1`。
 
 ## 功能
 
@@ -37,6 +37,7 @@ dsh plugin --profile web add git+ssh://git@github.com/nsecgo/dsh-web-search-exa.
 ## 包结构
 
 - `package.json`：`dsh.bundle.patch` 指向 `cordis.patch.yml`。
+- `package.json` 的 `engines.dsh` 声明支持的 DSH 版本范围（当前 `^0.3.0-rc.1`）；升级 DSH 后先核对 `dsh-web` 与 `dsh-launch-environment` 的 API 再调整该范围。
 - `cordis.patch.yml`：插入 Loader 行 `id: web-search-exa`、`name: dsh-web-search-exa`。
 - `lib/index.js`：插件入口，读取 `EXA_API_KEY` 并注册 provider。
 - `lib/provider.js`：`ExaSearchProvider` 与结果映射。
