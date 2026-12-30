@@ -1,7 +1,7 @@
 {
   "name": "dsh-web-search-exa",
-  "description": "Self-maintained Exa-backed search provider for the DeepSeek Harness web capability seam (ctx.web), forked from @deepseek-ai/dsh-web-search-exa@0.2.2-rc.1 and adapted to DSH 0.3.0-rc.1.",
-  "version": "0.3.0-rc.1.1",
+  "description": "Self-maintained Exa-backed search provider for the DeepSeek Harness web capability seam (ctx.web), forked from @deepseek-ai/dsh-web-search-exa@0.2.2-rc.1 and adapted to DSH 0.4.0-rc.2.",
+  "version": "0.4.0-rc.2.1",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -29,7 +29,7 @@
   },
   "engines": {
     "node": ">=24.22.3",
-    "dsh": "^0.3.0-rc.1"
+    "dsh": "^0.4.0-rc.2"
   },
   "dsh": {
     "bundle": {
@@ -37,10 +37,10 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.2.0",
-    "@deepseek-ai/dsh-launch-environment": "^0.3.0-rc.1",
-    "@deepseek-ai/dsh-web": "^0.3.0-rc.1",
-    "@deepseek-ai/schemastery": "~3.20.0"
+    "@deepseek-ai/cordis": "~4.3.0",
+    "@deepseek-ai/dsh-launch-environment": "^0.4.0-rc.2",
+    "@deepseek-ai/dsh-web": "^0.4.0-rc.2",
+    "@deepseek-ai/schemastery": "~3.21.0"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/cordis": {
